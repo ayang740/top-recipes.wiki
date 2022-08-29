@@ -38,68 +38,74 @@
 
 
 <br></br>
-# Image
+# Recipes
 
-### Post Image
+### Post Recipes
 
-* As a logged in user, I want to be able to post images.
-  * When I'm on the `/feed or /myfeed` page:
-    * I can post an image and provide the necessary details.
-      * So that I can share my life with others.
+* As a logged in user, I want to be able to post recipes.
+  * When I'm on the `/recipes/post` page:
+    * I can post an image, ingredients, and instructions.
+      * So that I can share my recipe with others.
 
-### View Image
-* As a logged in user, I want to be able to view all the images that I have posted.
-  * When I'm on the `/users/:id` page:
-    * I can view all of the images that I have posted.
-      * So that I can see all of my posts in one place.
+### View Recipes
+* As a logged in user, I want to be able to view all the recipes that have been posted.
+  * When I'm on the `/recipes` page:
+    * I can view all of the recipes that have been posted.
+      * So that I can see all recipes in one place.
 
 * As a logged in user, I want to be able to view a specific post and its details .
-  * When I'm on the `/posts/:id` page:
+  * When I'm on the `/recipes/:id` page:
     * I can view the content of the post, as well as the associated comments and likes.
       * So that I can see what my post looks like to others.
 
-### Updating Image
+* As a logged in user, I want to be able to view all the recipes that have been posted.
+  * When I'm on the `/users/:id` page:
+    * I can view all of the recipes that I have posted.
+      * So that I can see all of my recipes in one place.
 
-* As the owner of the image, I want to be able to edit the details of my image an Edit button associated with the image anywhere that the image appears.
-  * When I'm on the `/posts/:id` page:
-    * I can click "Edit" to change my image information.
+### Updating Recipe
+
+* As the owner of the Recipe, I want to be able to edit the details of my recipe with an edit button
+  * When I'm on the `/recipes/:id` page:
+    * I can click "Edit" to change my recipe information.
       
-### Deleting Image
+### Deleting Recipe
 
-* As a logged in user, I want to be able to delete my image by clicking a Delete button associated with the image.
-  * When I'm on the `/posts/:id` pages:
-    * I can click "Delete" to permanently delete an image and all of its associated comments and likes.
+* As a logged in user, I want to be able to delete my recipe by clicking a Delete button associated with the recipe.
+  * When I'm on the `/recipes/:id` pages:
+    * I can click "Delete" to permanently delete an recipe and all of its associated reviews.
       
 
 <br></br>
-# Comments
+# Reviews
 
-### Create Comments
+### Create Reviews
 
-* As a logged in user, I want to be able to comment on a post.
-  * When I'm on the `/ or /posts/:id` page:
-    * I can create a comment on an image.
-      * So that I can communicate with the users that posted the image.
+* As a logged in user, I want to be able to review a recipe.
+  * When I'm on the `/recipes/:id` page:
+    * I can create a review on a recipe.
+      * So that I can give an opinion on the recipe.
 
-### Viewing Comments
+### Viewing Reviews
 
-* As a logged in user, I want to be able to view all the comments on an image.
+* As a user, I want to be able to view all the reviews on a recipe.
   * When I'm on the `/posts/:id/` page:
-    * I can view all of the comments.
-      * So that I can interact with people that are commenting on the same image.
+    * I can view all of the reviews.
+      * So that I can see how good a recipe is.
 
 
-### Updating Comments
+### Updating Reviews
 
-* As the owner of the comments, I want to be able to edit my comment by clicking an Edit button associated with the comment anywhere that the comment appears.
+* As the owner of the review, I want to be able to edit my review by clicking an Edit button associated with the review anywhere that the review appears.
   * When I'm on the `/posts/:id/` pages:
-    * I can click "Edit" to update my comment.
+    * I can click "Edit" to update my review.
+      * So that if I change my opinion on a recipe my review reflects it.
       
 ### Deleting Comments
 
-* As the owner of the comments, I want to be able to delete my comment by clicking a Delete button associated with the comment.
+* As the owner of the review, I want to be able to delete my review by clicking a Delete button associated with the review.
   * When I'm on the `/posts/:id/` pages:
-    * I can click "Delete" to permanently delete a comment.
+    * I can click "Delete" to permanently delete a review.
       
 
 <br></br>
