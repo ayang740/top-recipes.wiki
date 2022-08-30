@@ -139,27 +139,27 @@
 ### Create list of ingredients 
 
 * As a logged in user, I want to create a list of ingredients to use.
-  * When I'm on the `/grocerylist` page:
+  * When I'm on the `/grocerylists` page:
       * I want to be able make a list of ingredients
 
 ### Viewing Grocery List
 
 * As a logged in user, I want to be able to view all my grocery lists
-  * When I'm on the `/grocerylist` page:
+  * When I'm on the `/grocerylists` page:
     * I can view all of the lists that I created.
       * So that I can see all my lists in one place.
 
-* As a logged in user, I want to be able to view a specific list and its details .
-  * When I'm on the `/grocerylist/:id` page:
+* As a logged in user, I want to be able to view a specific list and its details.
+  * When I'm on the `/grocerylists/:id` page:
     * I can view the content of the list, as well as whether I have obtained a specific ingredient.
       * So that I can see what I still need to buy.
 
 ### Updating Grocery
 
-* As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review anywhere that the review appears.
-  * When I'm on the `/posts/:id/` pages:
-    * I can click "Edit" to update my review.
-      * So that if I change my opinion on a recipe my review reflects it.
+* As a logged in user, I want to be able to update a grocery list by clicking a "check" button associated with the list.
+  * When I'm on the `/grocerylists/:id/` pages:
+    * I can click "check" button to update my review.
+      * So that I can keep track of ingredients I have bought.
 
 ### Deleting a Grocery List
 
