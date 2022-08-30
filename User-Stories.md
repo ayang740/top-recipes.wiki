@@ -109,63 +109,60 @@
       
 
 <br></br>
-# Likes 
+# Recipe Box 
 
-### Like an image
+### Adding Recipe to Recipe Box
 
-* As a logged in user, I want to be able to like a image.
-  * When I'm on the `/ or /posts/:id` page:
-    * I can like an image.
-      * So that I can show that I liked the post.
+* As a logged in user, I want to be able add a recipe to my personal recipe box.
+  * When I'm on the `/recipes/:id` page:
+    * I can click a button to add the recipe to my recipe box.
+      * So that I can save the recipe to make later.
 
-### Viewing likes
+### Viewing Recipe Box
 
-* As a logged in user, I want to be able to view all likes on a particular image.
-  * When I'm on the `/feed or /posts/:id` page:
-    * I can view all of the likes.
-      * So that I can see how popular the post is.
+* As a logged in user, I want to be able to view all recipes in my recipe box.
+  * When I'm on the `/recipebox` page:
+    * I can view all of the recipes I have saved.
+      * So that I can see what recipe I want to make.
       
-### Deleting like
+### Deleting Recipe from Recipe Box
 
-* As a logged in user, I want to be able to delete my like by clicking the "Like" button a second time.
-  * When I'm on the `/ or /post/:id` page:
-    * I can click the "like" button to remove my like.
+* As a logged in user, I want to be able to remove recipes from my recipe box.
+  * When I'm on the `/recipes/:id or /recipebox` page:
+    * I can click the same button used to add the recipe to remove the recipe.
 
-### **Future implementation:
-* Likes on comments
- * When I click the like button on comment I am able to like and unlike the comment itself
+
 
 <br></br>
-# Followers and feed
+# Grocery List
 
-### Follow a user
+### Create list of ingredients 
 
-* As a logged in user, I want to follow other users.
-  * When I'm on another user's `/users/:id` page:
-      * I want to be able to be follow a user's profile
+* As a logged in user, I want to create a list of ingredients to use.
+  * When I'm on the `/grocerylist` page:
+      * I want to be able make a list of ingredients
 
-### Deleting a follow
+### Viewing Grocery List
 
-* As a logged in user, I want to be able to unfollow a user by clicking the "Follow" button a second time.
-  * When I'm on a user's `/users/:id` page:
-    * I can click the "Follow" button again to unfollow.
+* As a logged in user, I want to be able to view all my grocery lists
+  * When I'm on the `/grocerylist` page:
+    * I can view all of the lists that I created.
+      * So that I can see all my lists in one place.
 
-### Viewing users that follow a profile
+* As a logged in user, I want to be able to view a specific list and its details .
+  * When I'm on the `/grocerylist/:id` page:
+    * I can view the content of the list, as well as whether I have obtained a specific ingredient.
+      * So that I can see what I still need to buy.
 
-* As a logged in user, I want to be able to view all of the people that the profile is following.
-  * When I'm on the `/users/:id/followed` page:
-    * I can view all of the users that I follow
-      * So that I can see who I follow. 
+### Updating Grocery
 
-### Viewing all the followers of a profile
+* As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review anywhere that the review appears.
+  * When I'm on the `/posts/:id/` pages:
+    * I can click "Edit" to update my review.
+      * So that if I change my opinion on a recipe my review reflects it.
 
-* As a logged in user, I want to be able to view all of the people that are following a certain profile.
-  * When I'm on the `/users/:id/followers` page:
-    * I can view all of the users that follow my profile
-      * So that I can see the users that follow me. 
+### Deleting a Grocery List
 
-
-### Feed
-* As a logged in user, I want to be able to see what the users that I have followed have posted
-   * when I am on my `/myfeed` page:
-     * I can view the posts from other users that I have followed
+* As a logged in user, I want to be able to delete a grocery list.
+  * When I'm on a user's `/grocerylist` page:
+    * I can click the "Delete" button to remove the list.
