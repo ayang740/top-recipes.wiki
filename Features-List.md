@@ -15,7 +15,8 @@
 * a user can remove recipes from their box
 * authenticated users can view their own recipe box
 
-## Following & photo feed
-* users are able to follow other users
-* users can unfollow any user
-* users can view posts made by the people they follow in a feed
+## Grocery List
+* users are able to make grocery lists
+* users can view all their grocery lists
+* users can mark off items they have gotten on their list
+* users can delete grocery lists
